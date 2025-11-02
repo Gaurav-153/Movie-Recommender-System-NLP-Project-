@@ -54,3 +54,24 @@ It recommends movies similar to the one you search for by analyzing movie **cast
 ┣ 📜 similarity.pkl
 ┣ 📜 .gitignore
 ┗ 📜 README.md
+
+
+---
+
+## ⚙️ Installation
+
+### 1️⃣ Clone repo
+```bash
+git clone https://github.com/yourusername/movie-recommender-system.git
+cd movie-recommender-system
+```
+### 2️⃣ Install dependencies
+```bash
+pip install -r requirements.txt
+```
+### 3️⃣Run App
+```bash
+python app.py
+Open browser:
+http://127.0.0.1:5000/
+```
