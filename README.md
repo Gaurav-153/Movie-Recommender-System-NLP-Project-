@@ -32,8 +32,9 @@ It recommends movies similar to the one you search for by analyzing movie **cast
 
 | Technology | Usage |
 |-----------|-------|
-| Python | NLTK |
+| Python | Core Logic |
 | Pandas, NumPy | Data handling |
+| NLP | Converting Words To Vectors |
 | Scikit-Learn | NLP vectorization & similarity |
 | Flask | Web backend |
 | HTML, CSS, Bootstrap | Frontend |
@@ -42,3 +43,14 @@ It recommends movies similar to the one you search for by analyzing movie **cast
 
 ## 📂 Project Structure
 
+📦 movie-recommender
+┣ 📂 templates
+┃ ┗ index.html
+┣ 📂 static
+┃ ┗ styles.css
+┣ 📜 app.py
+┣ 📜 movie_recommender_system.ipynb
+┣ 📜 movies.pkl
+┣ 📜 similarity.pkl
+┣ 📜 .gitignore
+┗ 📜 README.md
